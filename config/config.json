@@ -1,0 +1,21 @@
+{
+  "budgetMetric": "total",
+  "dailyTokenLimit": 250000000,
+  "modelLimits": {
+    "deepseek-v4-flash": {
+      "dailyLimit": 60000000,
+      "warning": 0.8,
+      "critical": 0.9
+    }
+  },
+  "alertThresholds": {
+    "warning": 0.8,
+    "critical": 0.9
+  },
+  "alertCooldownMinutes": 30,
+  "telegram": {
+    "enabled": true
+  },
+  "trackedSessionsDir": "/home/clawbox/.openclaw/agents/main/sessions",
+  "dataDir": "/home/clawbox/.openclaw/workspace/data/token-watch"
+}
